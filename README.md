@@ -27,6 +27,7 @@ historico-clasicos/
 ├── 01_base_de_datos.ipynb                  # Descarga los datos y los guarda en Drive
 ├── 02_mapa_de_tiros.ipynb                  # Plantilla: mapa de tiros y carrera de xG
 ├── 03_tabla_unificada.ipynb                # Une StatsBomb y API-Football en una tabla (43 Clásicos)
+├── 04_red_de_pases.ipynb                   # Plantilla: red de pases (ejemplo: 1-3 de 2011)
 ├── README.md
 ├── LICENSE
 └── .gitignore
